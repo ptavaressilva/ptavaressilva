@@ -2,16 +2,7 @@
 
 <div align="center">
 
-<table border="0" cellspacing="0" cellpadding="0" style="border-collapse:collapse;border:none!important">
-  <tr>
-    <td style="border:none!important"><img src="https://github.com/ptavaressilva.png" width="180" alt="Pedro Tavares Silva" /></td>
-    <td style="border:none!important">
-      <h1>Pedro Tavares Silva</h1>
-      <h3>ML &amp; GenAI Ops Engineer · Madrid, Spain</h3>
-      <p><b>Building useful things with AI, robotics, cloud services, and electronics.</b></p>
-    </td>
-  </tr>
-</table>
+<h1 align="center">Pedro Tavares Silva</h1>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00C2FF&center=true&vCenter=true&width=760&lines=Building+useful+things+with+AI;Shipping+ML+and+GenAI+systems;Making+robots+walk+and+machines+think;Cloud+%2B+automation+%2B+electronics" alt="Typing SVG" /></a>
 
