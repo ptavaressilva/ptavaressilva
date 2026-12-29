@@ -2,7 +2,16 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071739,50:512DA8,100:00C2FF&height=180&section=header&text=Pedro%20Tavares%20Silva&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20%26%20GenAI%20Ops%20Engineer%20%E2%80%A2%20Madrid%2C%20Spain&descSize=18&descAlignY=58" width="100%" alt="Pedro Tavares Silva" />
+<table border="0" cellspacing="0" cellpadding="0" style="border-collapse:collapse;border:none!important">
+  <tr>
+    <td style="border:none!important"><img src="https://github.com/ptavaressilva.png" width="180" alt="Pedro Tavares Silva" /></td>
+    <td style="border:none!important">
+      <h1>Pedro Tavares Silva</h1>
+      <h3>ML &amp; GenAI Ops Engineer · Madrid, Spain</h3>
+      <p><b>Building useful things with AI, robotics, cloud services, and electronics.</b></p>
+    </td>
+  </tr>
+</table>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=00C2FF&center=true&vCenter=true&width=760&lines=Building+useful+things+with+AI;Shipping+ML+and+GenAI+systems;Making+robots+walk+and+machines+think;Cloud+%2B+automation+%2B+electronics" alt="Typing SVG" /></a>
 
